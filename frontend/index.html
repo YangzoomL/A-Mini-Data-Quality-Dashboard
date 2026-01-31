@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Mini Data Quality Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>CheckMyData</h1>
+        <div class="tabs">
+            <button class="tab active" onclick="openTab('upload')">Upload</button>
+            <button class="tab" onclick="openTab('datasets')">Datasets</button>
+            <button class="tab" onclick="openTab('report')">Report</button>
+        </div>
+
+        <div id="upload" class="tab-content active">
+            <form id="uploadForm">
+                <input type="text" id="datasetName" placeholder="Dataset name" required />
+                <input type="file" id="csvFile" accept=".csv" required />
+                <button type="submit">Upload</button>
+            </form>
+            <p id="uploadMessage"></p>
+        </div>
+
+        <div id="datasets" class="tab-content">
+            <ul id="datasetList"></ul>
+        </div>
+
+        <div id="report" class="tab-content">
+            <h2>Dataset Report</h2>
+            <div id="reportContent"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
